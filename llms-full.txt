@@ -57,7 +57,7 @@ The homepage lists twelve projects. The résumé picks five of them and adds Pop
 - Stack: Python · Whisper · Ollama
 - Link: https://github.com/BiswasMosam/Aminal-Public
 
-Speech, LLM intent, vision and text-to-speech, all on-device: voice, vision and memory run on your own GPU and nothing leaves the machine. 29K lines of Python, 125 commands, 849 tests. An active project, still being extended. The source code is private; the public repository is a write-up of the architecture, capabilities, engineering notes and roadmap.
+Speech, LLM intent, vision and text-to-speech, all on-device: voice, vision and memory run on your own GPU and nothing leaves the machine. 75K lines of Python, 219 commands, 2,300+ tests. An active project, still being extended. The source code is private; the public repository is a write-up of the architecture, capabilities, engineering notes and roadmap.
 
 ### Locals
 
