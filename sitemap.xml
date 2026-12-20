@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Every page on this domain that should be in search, the project pages included: Google reads
      one sitemap per host, so a new project with a page gets a line here, not a sitemap of its own.
-     Only real last-changed dates. To-Do is out while its address redirects to the sign-in page. -->
+     Only real last-changed dates. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.mosambiswas.com/</loc>
@@ -37,6 +37,10 @@
   </url>
   <url>
     <loc>https://www.mosambiswas.com/Desktop-pet/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mosambiswas.com/To-Do/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>
