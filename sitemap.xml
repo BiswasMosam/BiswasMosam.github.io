@@ -1,21 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Every page on this domain that should be in search, the project pages included: Google reads
+     one sitemap per host, so a new project with a page gets a line here, not a sitemap of its own.
+     Only real last-changed dates. To-Do is out while its address redirects to the sign-in page. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.mosambiswas.com/</loc>
-    <lastmod>2025-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://www.mosambiswas.com/sheichobi/sheichobi.html</loc>
-    <lastmod>2025-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.mosambiswas.com/resume.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://www.mosambiswas.com/certificates.html</loc>
-    <lastmod>2025-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mosambiswas.com/sheichobi/sheichobi.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mosambiswas.com/Fill.ai/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mosambiswas.com/Locals/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mosambiswas.com/PixelShift/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mosambiswas.com/MyQr/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mosambiswas.com/Desktop-pet/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>

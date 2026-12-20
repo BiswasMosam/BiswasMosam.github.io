@@ -34,8 +34,21 @@
 - [Sim Sim](https://github.com/BiswasMosam/SimSim-Virtual-Assistant): voice-driven AI desktop assistant with 23 commands, from alarms and news to WhatsApp and games. Python, PySide6. 2024
 - [Flex Card](https://github.com/BiswasMosam/Flex-Card): Windows app that scans your hardware and exports a share-ready PNG spec card. Python, PyQt5. 2024
 - [To-Do](https://www.mosambiswas.com/To-Do/): full-stack task boards with sign-in, Node backend to front end. Node.js, JS. 2024. Live
+- [MyQr](https://www.mosambiswas.com/MyQr/): in-browser QR code maker; shapes, colors and pictures, exported as PNG or SVG, and nothing is uploaded. Vanilla JS. 2026. Live. Source: https://github.com/BiswasMosam/MyQr
+- [Desktop-pet](https://www.mosambiswas.com/Desktop-pet/): a desk companion with two eyes on a small OLED, the physical face of AMINAL; the link is its handbook. C++, STM32. 2026. Source: https://github.com/BiswasMosam/Desktop-pet
 - [Pops](https://github.com/BiswasMosam/Pops) and [Order Control](https://github.com/BiswasMosam/Order-Control): two offline Android apps for real small businesses: an order tracker that replaced a fabrication firm's paper diary, and a food stall order board on transactional SQLite with 13 unit tests. Flutter, Dart. 2026
 - [Shellfolio](https://github.com/BiswasMosam/Shellfolio): this portfolio in a terminal. `ssh mosambiswas.com` opens it as an app and `curl mosambiswas.com` prints the résumé; one Go binary on a Linux VPS with auto-renewed TLS, per-IP rate limiting, session caps and a least-privilege systemd service. Go, SSH, Linux. 2026
+
+## Project pages, in Markdown
+
+Each project with a page of its own has the same two files beside it: an index, and everything in one file.
+
+- [Fill.ai](https://www.mosambiswas.com/Fill.ai/llms.txt), [in full](https://www.mosambiswas.com/Fill.ai/llms-full.txt)
+- [Locals](https://www.mosambiswas.com/Locals/llms.txt), [in full](https://www.mosambiswas.com/Locals/llms-full.txt)
+- [PixelShift](https://www.mosambiswas.com/PixelShift/llms.txt), [in full](https://www.mosambiswas.com/PixelShift/llms-full.txt)
+- [MyQr](https://www.mosambiswas.com/MyQr/llms.txt), [in full](https://www.mosambiswas.com/MyQr/llms-full.txt)
+- [Desktop-pet](https://www.mosambiswas.com/Desktop-pet/llms.txt), [in full](https://www.mosambiswas.com/Desktop-pet/llms-full.txt)
+- [To-Do](https://www.mosambiswas.com/To-Do/llms.txt), [in full](https://www.mosambiswas.com/To-Do/llms-full.txt)
 
 ## Proof
 

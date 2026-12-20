@@ -2,7 +2,7 @@
 
 > Portfolio of Mosam Biswas, a software engineer in Navi Mumbai, India, working across AI / ML and full-stack development. A 2026 B.Tech AI & Data Science graduate of RAIT (D. Y. Patil Deemed to be University) with a software internship, a co-authored IEEE paper, and shipped work that ranges from a fully local voice assistant to an AI form-filling Chrome extension. Open to full-time roles and internships.
 
-This is the whole of www.mosambiswas.com as one Markdown file, written for language models and for anyone who would rather read than scroll. The short index is https://www.mosambiswas.com/llms.txt. Last updated 16 December 2026.
+This is the whole of www.mosambiswas.com as one Markdown file, written for language models and for anyone who would rather read than scroll. The short index is https://www.mosambiswas.com/llms.txt. Last updated 20 December 2026.
 
 ## At a glance
 
@@ -48,7 +48,7 @@ Jan / Apr 2026 · Mumbai
 
 ## Selected work
 
-The homepage lists twelve projects. The résumé picks five of them and adds Pops and Order Control, and Shellfolio, so all fourteen are here. More experiments are on https://github.com/BiswasMosam.
+The homepage lists twelve projects. The résumé picks five of them and adds Pops and Order Control, and Shellfolio. MyQr and Desktop-pet have pages of their own on this site. All sixteen are here, and the six with a page have a longer file beside it, for example https://www.mosambiswas.com/Fill.ai/llms-full.txt. More experiments are on https://github.com/BiswasMosam.
 
 ### AMINAL
 
@@ -161,6 +161,26 @@ A Windows desktop app that scans your hardware and exports a polished PNG summar
 - Live: https://www.mosambiswas.com/To-Do/
 
 Task boards with sign-in, from the Node backend to the front end. Small, but the whole loop.
+
+### MyQr
+
+- What: In-browser QR code maker
+- Year: 2026
+- Stack: Vanilla JS
+- Live: https://www.mosambiswas.com/MyQr/
+- Source: https://github.com/BiswasMosam/MyQr
+
+Turns a link into a QR code with its own shapes, colors and pictures, saved as PNG or SVG. The link and the picture stay in the browser. Every pairing of shapes was exported and read back with two QR decoders.
+
+### Desktop-pet
+
+- What: A desk companion with a face
+- Year: 2026
+- Stack: C++ · STM32 · Arduino framework
+- Handbook: https://www.mosambiswas.com/Desktop-pet/
+- Source: https://github.com/BiswasMosam/Desktop-pet
+
+Two rounded eyes on a 0.96 inch OLED that glance around, blink and doze off. Connected to the PC over USB or WiFi it is the physical face of AMINAL; on its own it keeps the time and the weather.
 
 ### Pops and Order Control
 
