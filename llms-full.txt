@@ -2,7 +2,7 @@
 
 > Portfolio of Mosam Biswas, a software engineer in Navi Mumbai, India, working across AI / ML and full-stack development. A 2026 B.Tech AI & Data Science graduate of RAIT (D. Y. Patil Deemed to be University) with a software internship, a co-authored IEEE paper, and shipped work that ranges from a fully local voice assistant to an AI form-filling Chrome extension. Open to full-time roles and internships.
 
-This is the whole of www.mosambiswas.com as one Markdown file, written for language models and for anyone who would rather read than scroll. The short index is https://www.mosambiswas.com/llms.txt. Last updated 20 December 2026.
+This is the whole of www.mosambiswas.com as one Markdown file, written for language models and for anyone who would rather read than scroll. The short index is https://www.mosambiswas.com/llms.txt. Last updated 22 December 2026.
 
 ## At a glance
 
@@ -205,7 +205,7 @@ Pops is the order tracker that replaced a fabrication firm's paper diary, and Or
 
 What can be checked without taking anyone's word for it:
 
-- Tests that GitHub Actions runs on every push, with the latest result public: Fill.ai, 44 unit tests plus the 121-check end-to-end suite in Chrome (https://github.com/BiswasMosam/Fill.ai/actions/workflows/tests.yml); Locals, 226 tests, with Fill.ai built beside it (https://github.com/BiswasMosam/Locals/actions/workflows/tests.yml); Dacx, 60 (https://github.com/BiswasMosam/Dacx/actions/workflows/tests.yml); Peghunt, 44 (https://github.com/BiswasMosam/Peghunt/actions/workflows/tests.yml); Order Control, 13 (https://github.com/BiswasMosam/Order-Control/actions/workflows/tests.yml); Shellfolio, go vet, tests and the Linux build (https://github.com/BiswasMosam/Shellfolio/actions/workflows/tests.yml).
+- Tests that GitHub Actions runs on every push, with the latest result public: Fill.ai, 44 unit tests plus the 121-check end-to-end suite in Chrome (https://github.com/BiswasMosam/Fill.ai/actions/workflows/tests.yml); Locals, 226 tests, with Fill.ai built beside it (https://github.com/BiswasMosam/Locals/actions/workflows/tests.yml); Dacx, 213 (https://github.com/BiswasMosam/Dacx/actions/workflows/tests.yml); Peghunt, 44 (https://github.com/BiswasMosam/Peghunt/actions/workflows/tests.yml); Order Control, 13 (https://github.com/BiswasMosam/Order-Control/actions/workflows/tests.yml); Shellfolio, go vet, tests and the Linux build (https://github.com/BiswasMosam/Shellfolio/actions/workflows/tests.yml).
 - Fill.ai's releases are built and published by CI: https://github.com/BiswasMosam/Fill.ai/releases/latest
 - PixelForge's ROC curve (AUC = 0.89) and confusion matrix are in the repository: https://github.com/BiswasMosam/PixelForge#-results-stage-1
 - Running software anyone can open: `ssh mosambiswas.com` and `curl mosambiswas.com` (Shellfolio), https://www.mosambiswas.com/PixelShift/ and https://www.mosambiswas.com/To-Do/
