@@ -11,7 +11,7 @@
 ## Profile
 
 - [Portfolio](https://www.mosambiswas.com/): the homepage. Twelve selected projects, about, research, photography and a contact form
-- [Résumé](https://www.mosambiswas.com/resume.html): experience, seven selected projects, research, education, stack, certifications and leadership
+- [Résumé](https://www.mosambiswas.com/resume.html): experience, eight selected projects, research, education, stack, certifications and leadership
 - [Résumé PDF, one page](https://www.mosambiswas.com/MosamBiswasResume-BW.pdf): black and white, one page
 - [Résumé PDF, colored](https://www.mosambiswas.com/MosamBiswasResume.pdf): the same content in the site's design, two pages
 - [Certificates](https://www.mosambiswas.com/certificates.html): eleven certifications and recognitions, from an IEEE conference to Samsung's AI curriculum
@@ -22,16 +22,17 @@
 
 ## Work
 
-- [AMINAL](https://github.com/BiswasMosam/Aminal-Public): local-first voice assistant for Windows. Speech, LLM intent, vision and text-to-speech fully on-device; 75K lines of Python, 219 commands, 2,300+ tests. Python, Whisper, Ollama. 2026. The code is private; the public repo is the write-up
-- [Locals](https://www.mosambiswas.com/Locals/): a town of AI users that test web and Android apps the way real people do, and say where they got stuck. 114 locals from 9 job families, built from published research and marked draft until people in those jobs confirm them; human limits are enforced in code, not the prompt; two-stage agents finish 83% of tasks, close to the 78% real people manage, on a 4B local model. Python, Ollama, LLM agents, Playwright. 2026. Live
+- [AMINAL](https://github.com/BiswasMosam/Aminal-Public): local-first voice assistant for Windows. Speech, LLM intent, vision and text-to-speech fully on-device; 115K+ lines of Python, 250+ commands, 3,900+ tests. Python, Whisper, Ollama. 2026. The code is private; the public repo is the write-up
+- [Locals](https://www.mosambiswas.com/Locals/): a town of AI users that test web and Android apps the way real people do, and say where they got stuck. 114 locals from 9 job families, built from published research and marked draft until people in those jobs confirm them; human limits are enforced in code, not the prompt; they stumble where people did in 4 of 8 published usability experiments, on a 4B local model. Python, Ollama, LLM agents, Playwright. 2026. Live
 - [Fill.ai](https://www.mosambiswas.com/Fill.ai/): AI form-filling Chrome extension. Every answer must cite a profile field or it is thrown out; a 121-check end-to-end suite runs in Chrome on every push, and releases go out through CI/CD. JS, Chrome MV3, LLMs. 2026. Source: https://github.com/BiswasMosam/Fill.ai
-- [MindFirst](https://github.com/BiswasMosam/Mind-First): mental health screening. A GAD-7 style pre-screen run through a Random Forest decides who takes one of 7 condition tests, then hands back self-help and a doctor booking. Next.js, Flask, Prisma. 2025
-- [PixelForge](https://github.com/BiswasMosam/PixelForge): leukemia cell classification on C-NMC at 0.89 ROC-AUC, 84% accuracy and 95% recall; a custom spectral-norm GAN augments scarce data. PyTorch. 2025
+- [Dacx](https://www.mosambiswas.com/Dacx/): turns an Android phone into a wireless Stream Deck for a Windows PC, over your own WiFi with no cloud and no account. App keys, shortcuts, a trackpad, a volume knob and a Spotify remote; public release, 400+ tests on every push. Flutter, Dart, Python. 2026. Source: https://github.com/BiswasMosam/Dacx
+- [MindFirst](https://github.com/BiswasMosam/Mind-First): mental health screening, a team project. A GAD-7 style pre-screen run through a Random Forest decides who takes one of 7 condition tests, then hands back self-help and a doctor booking. Next.js, Flask, Prisma. 2025
+- [PixelForge](https://github.com/BiswasMosam/PixelForge): leukemia cell classification on C-NMC, a team project. 0.89 ROC-AUC, 84% accuracy and 95% recall; a custom spectral-norm GAN augments scarce data. PyTorch. 2025
 - [PixelShift](https://www.mosambiswas.com/PixelShift/): in-browser batch image converter, nothing is uploaded. Vanilla JS, Canvas. 2025. Live
-- [Rail Mitra](https://github.com/BiswasMosam/RailMind): railway platform and track optimizer; constraint programming hands back conflict-free schedules. Python, OR-Tools. 2025
-- [IntelliStatement](https://github.com/BiswasMosam/LLM-bank-statement-analyzer): LLM bank-statement analyzer, extraction from PDFs and images into structured data. FastAPI, Streamlit. 2025
+- [Rail Mitra](https://github.com/BiswasMosam/RailMind): railway platform and track optimizer, a team project; constraint programming hands back conflict-free schedules. Python, OR-Tools. 2025
+- [IntelliStatement](https://github.com/BiswasMosam/LLM-bank-statement-analyzer): LLM bank-statement analyzer, a team project. Extraction from PDFs and images into structured data. FastAPI, Streamlit. 2025
 - [Committee Connect](https://github.com/BiswasMosam/CommitteesManagement): Android app for college committees, a four-person RAIT mini project synced over Firebase. Android, Java. 2024
-- [Sim Sim](https://github.com/BiswasMosam/SimSim-Virtual-Assistant): voice-driven AI desktop assistant with 23 commands, from alarms and news to WhatsApp and games. Python, PySide6. 2024
+- [Sim Sim](https://github.com/BiswasMosam/SimSim-Virtual-Assistant): voice-driven AI desktop assistant, a team project. 23 commands, from alarms and news to WhatsApp and games. Python, PySide6. 2024
 - [Flex Card](https://github.com/BiswasMosam/Flex-Card): Windows app that scans your hardware and exports a share-ready PNG spec card. Python, PyQt5. 2024
 - [To-Do](https://www.mosambiswas.com/To-Do/): full-stack task boards with sign-in, Node backend to front end. Node.js, JS. 2024. Live
 - [MyQr](https://www.mosambiswas.com/MyQr/): in-browser QR code maker; shapes, colors and pictures, exported as PNG or SVG, and nothing is uploaded. Vanilla JS. 2026. Live. Source: https://github.com/BiswasMosam/MyQr
@@ -54,7 +55,7 @@ Each project with a page of its own has the same two files beside it: an index, 
 ## Proof
 
 - [Fill.ai tests](https://github.com/BiswasMosam/Fill.ai/actions/workflows/tests.yml): GitHub Actions runs 44 unit tests and the 121-check end-to-end suite, which loads the real extension into Chrome, on every push. Releases are built by [a second workflow](https://github.com/BiswasMosam/Fill.ai/actions/workflows/publish.yml)
-- [Locals tests](https://github.com/BiswasMosam/Locals/actions/workflows/tests.yml): 226 tests on every push, with Fill.ai built beside it so its task cards are checked against the real extension
+- [Locals tests](https://github.com/BiswasMosam/Locals/actions/workflows/tests.yml): 238 tests on every push, with Fill.ai built beside it so its task cards are checked against the real extension
 - [Dacx tests](https://github.com/BiswasMosam/Dacx/actions/workflows/tests.yml): 419 tests (181 for the phone app, 238 for the PC app) and static analysis on every push, including the connection layer against a real local WebSocket server
 - [Peghunt tests](https://github.com/BiswasMosam/Peghunt/actions/workflows/tests.yml): 44 tests and static analysis on every push
 - [Order Control tests](https://github.com/BiswasMosam/Order-Control/actions/workflows/tests.yml): 13 tests and static analysis on every push
