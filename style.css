@@ -668,6 +668,10 @@ section {
   display: block;
   overflow: hidden;
   padding-bottom: 0.06em;
+  /* fitLines() resizes this line and measures it in the same breath. Reduced
+     motion gives every element a 0.01ms transition, and a size mid-transition
+     still measures the old width, so the name shrank to nothing. */
+  transition: none;
 }
 
 .hero__line--outline {
