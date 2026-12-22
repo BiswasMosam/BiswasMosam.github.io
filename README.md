@@ -20,11 +20,11 @@
 
 The whole site is hand-written static files — no build step, no bundler, no icon packs. Every interaction is written from scratch. **Vol. 06 adds four motion engines** — a full-page WebGL ember field in raw GLSL, an inertial motion system, and page-specific choreographies for the certificates ("dossier") and the gallery ("darkroom") — still zero libraries.
 
-The only external dependency is Google Fonts. Everything else — the shader, the cursor, the reveals, the preloader — is vanilla JavaScript inside IIFEs with `'use strict'`, gated behind capability checks (`pointer: fine`, `prefers-reduced-motion`, WebGL support) so the site degrades gracefully on touch devices, slow connections, and with JavaScript disabled.
+There is no external dependency: the four typefaces are self-hosted too. The shader, the cursor, the reveals and the preloader are all vanilla JavaScript inside IIFEs with `'use strict'`, gated behind capability checks (`pointer: fine`, `prefers-reduced-motion`, WebGL support) so the site degrades gracefully on touch devices, slow connections, and with JavaScript disabled.
 
 | | |
 |---|---|
-| `FRONTEND` | Pure HTML5, CSS3 (~1,590 lines), Vanilla JS (~1,290 lines across five scripts) + GLSL — no libraries |
+| `FRONTEND` | Pure HTML5, CSS3 (~2,000 lines in style.css), Vanilla JS (~2,800 lines across ten files) + GLSL, no libraries |
 | `HOSTING` | GitHub Pages + custom domain via CNAME (www.mosambiswas.com) |
 | `PWA` | manifest.json + service worker: production-only in v6 (dev origins evict old workers + caches), SKIP_WAITING auto-update |
 | `SEO` | JSON-LD (WebSite + Person, ProfilePage, breadcrumbs), Open Graph, Twitter cards, one sitemap.xml for the whole domain, project pages included, robots.txt, canonical URL, [llms.txt](https://www.mosambiswas.com/llms.txt) + [llms-full.txt](https://www.mosambiswas.com/llms-full.txt) for language models |
@@ -50,7 +50,7 @@ BiswasMosam.github.io/
 
 <div align="center">
 
-**12** projects listed · **01** IEEE publication · **100** Lighthouse perf · **0kb** JS dependencies
+**12** projects listed · **01** IEEE publication · **100** Lighthouse SEO & best practices · **0kb** JS dependencies
 
 </div>
 
@@ -58,7 +58,7 @@ BiswasMosam.github.io/
 
 ## `(02) — TYPOGRAPHY` — Type is the *interface*
 
-Four Google Fonts, each with a strict role. Display type is fitted **edge-to-edge by JavaScript**: `fitLines()` measures each hero word at 100px, then scales the font-size by the ratio of line width to word width — re-run on font load and debounced resize, so "MOSAM" and "BISWAS" always touch both margins.
+Four open typefaces, self-hosted, each with a strict role. Display type is fitted **edge-to-edge by JavaScript**: `fitLines()` measures each hero word at 100px, then scales the font-size by the ratio of line width to word width — re-run on font load and debounced resize, so "MOSAM" and "BISWAS" always touch both margins.
 
 | Typeface | Role | Details |
 |---|---|---|
@@ -200,7 +200,7 @@ Links grow the dot to a 52px halo in `mix-blend-mode: difference`; links with th
 
 | | |
 |---|---|
-| `ZERO DEPS` | No framework, no icon font, no analytics script — the only third-party bytes are four Google Fonts with preconnect hints |
+| `ZERO DEPS` | No framework, no icon font, no analytics script and no third-party bytes: the four typefaces are served from this repo |
 | `GPU MOTION` | Every animation is transform/opacity only — reveals, marquee, parallax, cursor — so nothing forces layout or paint |
 | `RAF DISCIPLINE` | Scroll and mousemove handlers are passive and coalesced into requestAnimationFrame; resize work is debounced |
 | `IMAGES` | Photography ships as WebP with lazy loading + async decoding; the SheiChobi grid serves 900px thumbnails (~6× lighter) and saves full resolution for the lightbox; previews are CSS gradients instead of images |
@@ -208,7 +208,7 @@ Links grow the dot to a 52px halo in `mix-blend-mode: difference`; links with th
 | `REDUCED MOTION` | prefers-reduced-motion collapses all animation to 0.01ms, removes the shader canvas, kills the cursor and marquee — all four v6 engines bail before doing any work |
 | `GATED CSS` | Every v6 style block hides behind a JS-added class (`.has-motion`, `.has-dossier`, `.has-darkroom`) — without JS or with motion reduced, the stylesheet is inert and v5 reveals still work |
 | `NO-JS` | Reveal styles only apply under an html.js flag set by script — without JavaScript the site is simply… all visible |
-| `RESULT` | 100 Lighthouse performance, sub-second loads, installable as a PWA |
+| `RESULT` | Lighthouse on the live site, 22 December 2026: SEO 100, best practices 100, accessibility 96, performance 84 on a phone. Installable as a PWA |
 
 ---
 
