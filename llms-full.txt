@@ -10,7 +10,7 @@ This is the whole of www.mosambiswas.com as one Markdown file, written for langu
 - Role: Software engineer · AI / ML · Full-stack
 - Based in: Navi Mumbai, India (IST, UTC+5:30)
 - Education: B.Tech in Computer Engineering (Major: Artificial Intelligence and Data Science), Ramrao Adik Institute of Technology, D. Y. Patil Deemed to be University, 2022 / 2026
-- Experience: Software Developer Intern, Sedna Technologies, Mumbai, Jan / Apr 2026
+- Experience: Software Developer Intern, Sedna Technologies, Mumbai, Jan / Mar 2026
 - Research: co-author of an IEEE-published paper, ICAIIHI 2025
 - Status: Open to full-time roles and internships
 - Email: mosambiswas999@gmail.com
@@ -41,7 +41,7 @@ In numbers:
 
 ### Software Developer Intern · Sedna Technologies
 
-Jan / Apr 2026 · Mumbai
+Jan / Mar 2026 · Mumbai
 
 - Shipped work across 4 client projects, working directly with clients to gather requirements and resolve issues.
 - Designed and built a client-facing dashboard solo with Angular, Flask and MySQL over REST APIs, owning it from requirements to handover. It was later submitted as the B.Tech dissertation.

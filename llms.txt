@@ -18,7 +18,7 @@
 
 ## Experience
 
-- [Software Developer Intern, Sedna Technologies](https://www.mosambiswas.com/resume.html#experience): Jan / Apr 2026, Mumbai. Shipped work across 4 client projects and built a client-facing dashboard solo (Angular, Flask, MySQL), later submitted as the B.Tech dissertation
+- [Software Developer Intern, Sedna Technologies](https://www.mosambiswas.com/resume.html#experience): Jan / Mar 2026, Mumbai. Shipped work across 4 client projects and built a client-facing dashboard solo (Angular, Flask, MySQL), later submitted as the B.Tech dissertation
 
 ## Work
 
