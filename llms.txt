@@ -49,6 +49,7 @@ Each project with a page of its own has the same two files beside it: an index, 
 - [MyQr](https://www.mosambiswas.com/MyQr/llms.txt), [in full](https://www.mosambiswas.com/MyQr/llms-full.txt)
 - [Desktop-pet](https://www.mosambiswas.com/Desktop-pet/llms.txt), [in full](https://www.mosambiswas.com/Desktop-pet/llms-full.txt)
 - [To-Do](https://www.mosambiswas.com/To-Do/llms.txt), [in full](https://www.mosambiswas.com/To-Do/llms-full.txt)
+- [Dacx](https://www.mosambiswas.com/Dacx/llms.txt), [in full](https://www.mosambiswas.com/Dacx/llms-full.txt)
 
 ## Proof
 
@@ -59,7 +60,7 @@ Each project with a page of its own has the same two files beside it: an index, 
 - [Order Control tests](https://github.com/BiswasMosam/Order-Control/actions/workflows/tests.yml): 13 tests and static analysis on every push
 - [Shellfolio tests](https://github.com/BiswasMosam/Shellfolio/actions/workflows/tests.yml): go vet, the tests and the Linux build on every push. The server itself is live: `ssh mosambiswas.com`
 - [PixelForge results](https://github.com/BiswasMosam/PixelForge#-results-stage-1): the ROC curve (AUC = 0.89) and the confusion matrix behind the numbers above are in the repository as PDFs, next to the notebook
-- Live apps anyone can open: [Locals' window on real kept days](https://www.mosambiswas.com/Locals/), [PixelShift](https://www.mosambiswas.com/PixelShift/), [To-Do](https://www.mosambiswas.com/To-Do/), [Fill.ai's latest release](https://github.com/BiswasMosam/Fill.ai/releases/latest)
+- Live apps anyone can open: [Locals' window on real kept days](https://www.mosambiswas.com/Locals/), [PixelShift](https://www.mosambiswas.com/PixelShift/), [To-Do](https://www.mosambiswas.com/To-Do/), [Dacx's download page](https://www.mosambiswas.com/Dacx/), [Fill.ai's latest release](https://github.com/BiswasMosam/Fill.ai/releases/latest)
 - The IEEE paper below is on IEEE Xplore under its DOI
 
 ## Research
