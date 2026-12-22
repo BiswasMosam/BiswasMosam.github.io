@@ -55,7 +55,7 @@ Each project with a page of its own has the same two files beside it: an index, 
 
 - [Fill.ai tests](https://github.com/BiswasMosam/Fill.ai/actions/workflows/tests.yml): GitHub Actions runs 44 unit tests and the 121-check end-to-end suite, which loads the real extension into Chrome, on every push. Releases are built by [a second workflow](https://github.com/BiswasMosam/Fill.ai/actions/workflows/publish.yml)
 - [Locals tests](https://github.com/BiswasMosam/Locals/actions/workflows/tests.yml): 226 tests on every push, with Fill.ai built beside it so its task cards are checked against the real extension
-- [Dacx tests](https://github.com/BiswasMosam/Dacx/actions/workflows/tests.yml): 235 tests (116 for the phone app, 119 for the PC app) and static analysis on every push, including the connection layer against a real local WebSocket server
+- [Dacx tests](https://github.com/BiswasMosam/Dacx/actions/workflows/tests.yml): 276 tests (140 for the phone app, 136 for the PC app) and static analysis on every push, including the connection layer against a real local WebSocket server
 - [Peghunt tests](https://github.com/BiswasMosam/Peghunt/actions/workflows/tests.yml): 44 tests and static analysis on every push
 - [Order Control tests](https://github.com/BiswasMosam/Order-Control/actions/workflows/tests.yml): 13 tests and static analysis on every push
 - [Shellfolio tests](https://github.com/BiswasMosam/Shellfolio/actions/workflows/tests.yml): go vet, the tests and the Linux build on every push. The server itself is live: `ssh mosambiswas.com`
